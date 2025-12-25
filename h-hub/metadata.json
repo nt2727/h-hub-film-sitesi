@@ -1,0 +1,8 @@
+{
+  "name": "H-Hub AI Film Streaming",
+  "description": "A high-end cinematic streaming platform featuring AI-powered movie recommendations and smart search powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
